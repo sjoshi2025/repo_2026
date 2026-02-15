@@ -1,0 +1,9 @@
+name status
+a     p
+b     p
+c     a
+d     p
+e     a
+f     p
+g     p
+h     a
